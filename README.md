@@ -1,6 +1,6 @@
 # Block Hide and Seek
 
-A Minecraft Paper plugin for **1.21.1** where hiders disguise as blocks and seekers hunt them down. No client mods required — everything is server-side!
+A Minecraft Paper plugin for **1.21.4** where hiders disguise as blocks and seekers hunt them down. No client mods required - everything is server-side!
 
 ## How It Works
 
@@ -22,7 +22,7 @@ Double-click `BUILD.bat`. It downloads Maven automatically and builds the plugin
 mvn clean package
 ```
 
-The plugin JAR will be at `target/BlockHideSeek-1.0.0.jar`. Copy it into your Paper server's `plugins` folder.
+The plugin JAR will be at `target/BlockHideSeek-1.21.4.jar`. Copy it into your Paper server's `plugins` folder.
 
 ## Commands
 
@@ -64,7 +64,7 @@ allowed-blocks:           # Blocks hiders can disguise as
 
 ## Quick Start
 
-1. Install the plugin on a Paper 1.21.1 server
+1. Install the plugin on a Paper 1.21.4 server
 2. Stand where seekers should wait and run `/hs setseekerspawn`
 3. Make sure at least 2 players are online
 4. Run `/hs start <playerName>` to make someone the seeker
@@ -73,6 +73,6 @@ allowed-blocks:           # Blocks hiders can disguise as
 
 ## Requirements
 
-- Paper or Folia server for Minecraft **1.21.1**
+- Paper or Folia server for Minecraft **1.21.4**
 - Java **21**
 - No client mods needed for players

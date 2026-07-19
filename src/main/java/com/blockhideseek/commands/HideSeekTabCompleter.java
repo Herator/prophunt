@@ -15,7 +15,7 @@ import java.util.stream.Collectors;
 public class HideSeekTabCompleter implements TabCompleter {
 
     private static final List<String> SUBCOMMANDS = Arrays.asList(
-            "start", "stop", "setseekerspawn", "setgamespawn", "addblock", "removeblock",
+            "start", "stop", "spectate", "setseekerspawn", "setgamespawn", "addblock", "removeblock",
             "blocks", "settime", "setcountdown", "setcooldown", "reload"
     );
 
@@ -33,14 +33,24 @@ public class HideSeekTabCompleter implements TabCompleter {
             String partial = args[args.length - 1].toUpperCase();
 
             switch (sub) {
-                case "start" -> {
+                case "start", "spectate" -> {
                     // Suggest player names
                     completions = Bukkit.getOnlinePlayers().stream()
                             .map(Player::getName)
                             .filter(n -> n.toUpperCase().startsWith(partial))
                             .collect(Collectors.toList());
                 }
-                case "addblock", "removeblock" -> {
+                case "addblock" -> {
+                    completions = new ArrayList<>();
+                    if ("ALL".startsWith(partial)) completions.add("all");
+                    Arrays.stream(Material.values())
+                            .filter(Material::isBlock)
+                            .map(Material::name)
+                            .filter(n -> n.startsWith(partial))
+                            .limit(30)
+                            .forEach(completions::add);
+                }
+                case "removeblock" -> {
                     // Suggest block materials
                     completions = Arrays.stream(Material.values())
                             .filter(Material::isBlock)
