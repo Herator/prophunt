@@ -22,7 +22,7 @@ Double-click `BUILD.bat`. It downloads Maven automatically and builds the plugin
 mvn clean package
 ```
 
-The plugin JAR will be at `target/BlockHideSeek-1.21.4.jar`. Copy it into your Paper server's `plugins` folder.
+The plugin JAR will be at `target/BlockHideSeek-26.2.jar`. Copy it into your Paper server's `plugins` folder.
 
 ## Commands
 

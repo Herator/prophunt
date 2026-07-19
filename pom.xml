@@ -6,7 +6,7 @@
 
     <groupId>com.blockhideseek</groupId>
     <artifactId>BlockHideSeek</artifactId>
-    <version>1.21.4</version>
+    <version>26.2</version>
     <packaging>jar</packaging>
 
     <name>BlockHideSeek</name>

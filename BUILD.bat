@@ -28,7 +28,7 @@ echo   BUILD SUCCESSFUL!
 echo ====================================
 echo.
 echo Your plugin JAR is at:
-echo   %~dp0target\BlockHideSeek-1.21.4.jar
+echo   %~dp0target\BlockHideSeek-26.2.jar
 echo.
 echo Copy that file into your server's "plugins" folder!
 echo.
