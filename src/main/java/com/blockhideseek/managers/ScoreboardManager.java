@@ -38,10 +38,15 @@ public class ScoreboardManager {
         hiderTeam = scoreboard.registerNewTeam("hiders");
         hiderTeam.color(NamedTextColor.GREEN);
         hiderTeam.prefix(Component.text("[Hider] ", NamedTextColor.GREEN));
+        hiderTeam.setOption(Team.Option.NAME_TAG_VISIBILITY, Team.OptionStatus.NEVER);
 
         seekerTeam = scoreboard.registerNewTeam("seekers");
         seekerTeam.color(NamedTextColor.RED);
         seekerTeam.prefix(Component.text("[Seeker] ", NamedTextColor.RED));
+        seekerTeam.setOption(Team.Option.NAME_TAG_VISIBILITY, Team.OptionStatus.NEVER);
+
+        hiderTeam.setOption(Team.Option.NAME_TAG_VISIBILITY, Team.OptionStatus.NEVER);
+        seekerTeam.setOption(Team.Option.NAME_TAG_VISIBILITY, Team.OptionStatus.NEVER);
 
         // Assign players to teams based on their roles
         for (Player player : gameManager.getPlayersInGame()) {
